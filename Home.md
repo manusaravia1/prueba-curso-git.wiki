@@ -1,5 +1,7 @@
 Welcome to the prueba-curso-git wiki!
 
+<p>from typing import Any</p>
+
 from typing import Any
 from cog import BasePredictor, Input, Path
 from tensorflow.keras.applications import InceptionV3, MobileNetV2
