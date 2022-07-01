@@ -1,4 +1,4 @@
-<p>**Welcome to the prueba-curso-git wiki!**</p>
+# <p>Welcome to the prueba-curso-git wiki!</p>
 
 <p>from typing import Any
 <br>from cog import BasePredictor, Input, Path</br>
